@@ -1,0 +1,42 @@
+<html>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<head>
+<title>Formulario</title>
+<link rel= "stylesheet" href= "estilosformulario.css">
+</head>
+<body>
+<nav>
+<ul>
+<li>
+<a href= "AS.html" target="_blank">Men&uacute;</a>
+<ul class="submenu">
+<li><a href= "info.html" target="_blank"> Informaci&oacute;n recabada</a></li>
+<li><a href= "galeria.html" target="_blank">Galer&iacute;a</a></li>
+<li><a href= "autor.html" target="_blank">Autor</a></li>
+<li><a href= "formulario.html" target="_blank">Registrate</a></li>
+</ul>
+</li>
+</ul>
+</nav>
+<br><br>
+<img src="mjmc.jpg" alt= "majima">
+<header>
+<h2>Formulario</h2>
+</header>
+<main>
+<form action="procesar.php" method="post">
+<label for="nombre">Nombre:</label>
+<input type="text" id="nombre" name="nombre" required>
+<br><br>
+<label for="correo">Correo electr&oacute;nico:</label>
+<input type="email" id="correo" name="correo" required>
+<br><br>
+<label for="mensaje">Mensaje:</label>
+<textarea id="mensaje" name="mensaje" rows="4" cols="40" required></textarea>
+<br><br>
+</main>
+<button type="submit">Enviar</button>
+</form>
+<footer><p>Fuentes Ter&aacute;n Valeria 2025</p></footer>
+</body>
+</html>
